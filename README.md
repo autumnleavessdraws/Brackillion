@@ -14,12 +14,16 @@ Brackillion covers various aspects of gameplay, largely centered around the high
 - Brackillion has 5 tiers of difficulty for questions.
 - I scrolled through the entire leaderboard for the "Name a high quota runner" question. Yes, it took me forever. If you're not on the answer list, DM (@matched23 on dc) me and ill see if I can add you!
 
-### References
+## References
 [Fandom Wiki](https://lethal-company.fandom.com/wiki/Lethal_Company_Wiki)
+
 [Miraheze Wiki](https://lethal.miraheze.org/wiki/Main_Page)
+
 [Wiki.gg Wiki](https://lethalcompany.wiki.gg/)
+
 [My Aura Sheet, Created by Wafrody](https://docs.google.com/spreadsheets/d/1vWCfFLKtKGKfPtftGQKqk-UWNMxHf2n563lDijt6LfM/edit?usp=sharing)
 
-### Check out my other creations!
+## Check out my other creations!
 [Lethal Company Category Extensions Spreadsheet - 100%](https://docs.google.com/spreadsheets/d/1ekhW-C1l3P_eYgddnBHxx-medguF8uLT6Vh-lpegKRg/edit?usp=sharing)
+
 [Lethal Company Trivia](https://docs.google.com/document/d/1REsjjIWuZkXXRKuWD1CmC6iiZdekkg07N5V3pQMWN8w/edit?usp=sharing)
