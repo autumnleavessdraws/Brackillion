@@ -23,6 +23,8 @@ Brackillion covers various aspects of gameplay, largely centered around the high
 
 [My Aura Sheet, Created by Wafrody](https://docs.google.com/spreadsheets/d/1vWCfFLKtKGKfPtftGQKqk-UWNMxHf2n563lDijt6LfM/edit?usp=sharing)
 
+[Alter Ego on YouTube](https://www.youtube.com/@alteregosocial)
+
 ## Check out my other creations!
 [Lethal Company Category Extensions Spreadsheet - 100%](https://docs.google.com/spreadsheets/d/1ekhW-C1l3P_eYgddnBHxx-medguF8uLT6Vh-lpegKRg/edit?usp=sharing)
 
