@@ -12,7 +12,7 @@ Brackillion covers various aspects of gameplay, largely centered around the high
 - Brackillion currently has a question pool of 35 questions, all covering different aspects of gameplay.
 - Brackillion has 6 rarities for answers, least to most rare being *Intern*, *Part-Timer*, *Employee*, *Leader*, *Boss*, and *One In A Brackillion*.
 - Brackillion has 5 tiers of difficulty for questions.
-- I scrolled through the entire leaderboard for the "Name a high quota runner" question. Yes, it took me forever. If you're not on the answer list, DM (@matched23 on dc) me and ill see if I can add you!
+- I scrolled through the entire leaderboard for the "Name a high quota runner" question. Yes, it took me forever. If you're not on the answer list, DM me (@matched23 on dc) and ill see if I can add you!
 
 ## References
 [Fandom Wiki](https://lethal-company.fandom.com/wiki/Lethal_Company_Wiki)
