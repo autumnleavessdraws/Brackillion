@@ -1,0 +1,59 @@
+@font-face {
+  font-family: "3270";
+  src: url("fonts/3270-Regular.woff") format("woff");
+}
+
+body {
+  background-color: #14110b;
+}
+
+.top-nav {
+  background-color: #14110b;
+  overflow: hidden;
+  display: flex;
+  padding: 0.1rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #ecba62;
+  font-family: "3270", monospace;
+  font-size: 1.2rem;
+  padding: 0.5rem;
+}
+
+.nav-link:hover {
+  background-color: #ecba62;
+  color: #14110b;
+}
+
+.about-content {
+  max-width: 80rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #ecba62;
+  font-family: "3270", monospace;
+}
+
+.about-hr {
+  color:#403020;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.main-content {
+  width: 95%;
+  max-width: 80rem;
+  border: 2px solid #ecba62;
+  background-color: #0f0d08;
+  padding: 0 1rem;
+  box-shadow: 0 0 10px #ecba62;
+  
+}
