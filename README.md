@@ -9,7 +9,7 @@ The goal of the game is to try to guess answers that few other people would gues
 Brackillion covers various aspects of gameplay, largely centered around the high quota community. It covers core game aspects such as entities, known internal files, lore, popular mods like Wesley's Moons, and additionally covers cultural aspects like players and known tech.
 
 ## Fun Facts
-- Brackillion currently has a question pool of 36 questions, all covering different aspects of gameplay.
+- Brackillion currently has a question pool of 35 questions, all covering different aspects of gameplay.
 - Brackillion has 6 rarities for answers, least to most rare being *Intern*, *Part-Timer*, *Employee*, *Leader*, *Boss*, and *One In A Brackillion*.
 - Brackillion has 5 tiers of difficulty for questions.
 - I scrolled through the entire leaderboard for the "Name a high quota runner" question. Yes, it took me forever. If you're not on the answer list, DM me (@matched23 on dc) and ill see if I can add you!

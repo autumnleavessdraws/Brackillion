@@ -15,9 +15,46 @@
 </div>
 
 <main class="main-content">
-  <header>
-    
+  <header class="game-header">
+    <div id="depth">
+      <h3 class="header-header">INTERIOR DEPTH</h3>
+      <span class="header-value">0m</span>
+    </div>
+    <div id="prompt-count">
+      <div class="prompt-boxes">
+        <div class="prompt-box"></div>
+        <div class="prompt-box"></div>
+        <div class="prompt-box"></div>
+        <div class="prompt-box"></div>
+        <div class="prompt-box"></div>
+        <div class="prompt-box"></div>
+        <div class="prompt-box"></div>
+      </div>
+      <h3 class="header-header">PROMPT 1 OF 7</h3>
+    </div>
+    <div id="credits">
+      <h3 class="header-header">COMPANY CREDITS</h3>
+      <span class="header-value" style="display:block; text-align:right;">0▮</span>
+    </div>
   </header>
+  <section class="question-container">
+    <div class="question">
+      <span id="question-prompt-count">PROMPT 1 OF 7</span>
+      <h2 id="question-text">Name a scrap item.</h2>
+      <span class="question-tip">▼ rarer answers equal deeper progress ▼</span>
+    </div>
+  </section>
+  <section class="autocorrect-container">
+    <div class="autocorrect-group">
+    <span id="autocorrect">Autocorrect</span>
+    </div>
+  </section>
+  <footer class="input-container">
+    <form class="input-group">
+      <input type="text" id="answer-input" placeholder="The Company lingers..." autocomplete="off" aria-label="Your answer">
+      <button type="submit" id="submit-button">Submit</button>
+    </form>
+  </footer>
 </main>
 
 </body>
